@@ -228,12 +228,12 @@
 # print(language)
 
 # Create a list of 5 numbers. Check if a number entered by the user exists in the list.
-num = [10,20,30,40,50]
-num = int(input("enter a num:"))
-if num in num:
-    print("num exists")
-else:
-    print("num does not exist")
+# num = [10,20,30,40,50]
+# num = int(input("enter a num:"))
+# if num in num:
+#     print("num exists")
+# else:
+#     print("num does not exist")
 
 
 

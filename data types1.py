@@ -251,6 +251,6 @@
 # print(new_dict)
 
 # Make a copy of a dictionary.
-student = {"name":"Jaswanth","age":24}
-new_dict = dict.copy(student)
-print(new_dict)
+# student = {"name":"Jaswanth","age":24}
+# new_dict = dict.copy(student)
+# print(new_dict)
